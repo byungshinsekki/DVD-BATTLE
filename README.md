@@ -1,18 +1,20 @@
 # DVD BATTLE
 
-Godot으로 만든 한국어 전략 자동 전투 게임입니다. 영웅 28명의 조합과 전술을 고르고 AI가 벌이는 전투를 지휘하세요.
+영웅 30명 중 내 팀을 꾸리고, 전장 21곳에서 AI가 벌이는 전투를 지휘하는 한국어 전략 게임입니다.
 
 ## Windows에서 바로 플레이하기
 
-**[V6.1 공개 프리뷰 · Windows x64 실행 파일](https://github.com/byungshinsekki/DVD-BATTLE/releases/download/v6.1.0/DVD_BATTLE_V6_1_Windows_x64.exe)**　|　[화면 안내서 포함 ZIP](https://github.com/byungshinsekki/DVD-BATTLE/releases/download/v6.1.0/DVD_BATTLE_V6_1_Windows_x64.zip)　|　[변경 사항과 파일 해시](https://github.com/byungshinsekki/DVD-BATTLE/releases/tag/v6.1.0)
+**[V6.3 실행 파일 받기 · Windows x64](https://github.com/byungshinsekki/DVD-BATTLE/releases/download/v6.3.0/DVD_BATTLE_V6_3_Windows_x64.exe)**　|　[관전 안내서와 경기 찾기가 포함된 ZIP](https://github.com/byungshinsekki/DVD-BATTLE/releases/download/v6.3.0/DVD_BATTLE_V6_3_Windows_x64.zip)　|　[변경 사항과 파일 해시](https://github.com/byungshinsekki/DVD-BATTLE/releases/tag/v6.3.0)
 
-- **바로 실행**하려면 `DVD_BATTLE_V6_1_Windows_x64.exe` 한 개만 받으세요. 별도 설치나 Godot 편집기가 필요 없습니다.
-- **안내서와 함께** 보려면 ZIP을 모두 풀고 `V61_GUIDE_KO.html`을 여세요. 같은 폴더의 EXE로 게임을 실행합니다.
-- 첫 경기에서는 **AI 대전 → 1대1 → AI 선픽**을 눌러 보세요. 팀전에서는 **G**로 지휘하고 결과 화면에서 승부처를 복기할 수 있습니다.
+- **바로 실행**하려면 `DVD_BATTLE_V6_3_Windows_x64.exe` 한 개만 받으세요. 설치, Godot 편집기, 게임 계정이 필요 없습니다.
+- **안내서와 함께** 보려면 ZIP을 모두 풀고 같은 폴더의 EXE를 실행하세요. `V63_GUIDE_KO.html`에서 조작법과 실제 게임 화면을, `V63_MATCHES_KO.html`에서 7,020개 대진과 240개 교대 경기를 볼 수 있습니다.
+- 첫 경기는 홈에서 **신규 영웅전**을 누르세요. **전체** 시야에서 오른쪽 **신규 영웅 기술** 목록을 열고 **자기기만**을 고른 뒤 **N**을 누르면 마법사가 체력 964를 210으로 오인하는 순간에 멈춥니다. **Space**로 이어 보거나 마침표로 한 틱씩 진행하세요.
 
-V6.1은 Windows용 공개 프리뷰입니다. 1대1의 일부 선픽 편중과 대법관의 3대3·거점전 약세가 남아 있습니다. 실행 파일은 코드 서명이 없어 Windows에서 게시자 확인 경고가 나타날 수 있습니다.
+골렘은 걸음으로 공격하고, 심장이 깨질 때까지 마법 피해를 막습니다. 환각술사는 적마다 다른 환영을 보여 주고 자기 체력과 기술 대기시간을 잘못 판단하게 합니다. **전투 도감**에서 두 영웅의 기술을 시연할 수 있습니다.
 
-이 저장소의 공개 소스와 GitHub가 자동으로 만드는 ‘Source code’ 압축 파일은 **V2 프리뷰 · 드래프트 핫픽스**입니다. V6.1을 플레이하려면 위의 EXE 또는 ZIP을 받으세요.
+Windows 파일에는 코드 서명이 없어 게시자 확인 경고가 표시될 수 있습니다. [SHA-256 확인 파일](https://github.com/byungshinsekki/DVD-BATTLE/releases/download/v6.3.0/SHA256SUMS.txt)도 제공합니다. [V6.1 공개 프리뷰](https://github.com/byungshinsekki/DVD-BATTLE/releases/tag/v6.1.0)도 계속 받을 수 있습니다.
+
+> **V6.3을 플레이하려면 위의 EXE 또는 ZIP을 받으세요.** 이 저장소의 공개 소스와 GitHub가 자동 생성하는 ‘Source code’ 압축 파일은 V2 프리뷰입니다.
 
 ## Linux 배포판
 
