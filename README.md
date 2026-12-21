@@ -1,6 +1,18 @@
 # DVD BATTLE
 
-Godot으로 만든 한국어 전략 자동 전투 게임입니다. 현재 공개 소스는 **V2 프리뷰 · 드래프트 핫픽스**입니다.
+Godot으로 만든 한국어 전략 자동 전투 게임입니다. 영웅 28명의 조합과 전술을 고르고 AI가 벌이는 전투를 지휘하세요.
+
+## Windows에서 바로 플레이하기
+
+**[V6.1 공개 프리뷰 · Windows x64 실행 파일](https://github.com/byungshinsekki/DVD-BATTLE/releases/download/v6.1.0/DVD_BATTLE_V6_1_Windows_x64.exe)**　|　[화면 안내서 포함 ZIP](https://github.com/byungshinsekki/DVD-BATTLE/releases/download/v6.1.0/DVD_BATTLE_V6_1_Windows_x64.zip)　|　[변경 사항과 파일 해시](https://github.com/byungshinsekki/DVD-BATTLE/releases/tag/v6.1.0)
+
+- **바로 실행**하려면 `DVD_BATTLE_V6_1_Windows_x64.exe` 한 개만 받으세요. 별도 설치나 Godot 편집기가 필요 없습니다.
+- **안내서와 함께** 보려면 ZIP을 모두 풀고 `V61_GUIDE_KO.html`을 여세요. 같은 폴더의 EXE로 게임을 실행합니다.
+- 첫 경기에서는 **AI 대전 → 1대1 → AI 선픽**을 눌러 보세요. 팀전에서는 **G**로 지휘하고 결과 화면에서 승부처를 복기할 수 있습니다.
+
+V6.1은 Windows용 공개 프리뷰입니다. 1대1의 일부 선픽 편중과 대법관의 3대3·거점전 약세가 남아 있습니다. 실행 파일은 코드 서명이 없어 Windows에서 게시자 확인 경고가 나타날 수 있습니다.
+
+이 저장소의 공개 소스와 GitHub가 자동으로 만드는 ‘Source code’ 압축 파일은 **V2 프리뷰 · 드래프트 핫픽스**입니다. V6.1을 플레이하려면 위의 EXE 또는 ZIP을 받으세요.
 
 ## Linux 배포판
 
@@ -8,7 +20,7 @@ Godot으로 만든 한국어 전략 자동 전투 게임입니다. 현재 공개
 
 Linux 검증 범위와 남은 제한은 릴리스에 첨부된 `LINUX_VALIDATION_KO.md`를 확인하십시오. 공개 저장소의 Linux 검증 워크플로는 업로드한 배포 파일의 해시를 확인하고, 격리된 사용자 폴더에서 실제 실행 파일을 시험합니다. 프리뷰의 기존 밸런스·성능 제한은 계속 적용됩니다.
 
-## 실행
+## V2 프리뷰 소스로 실행하기
 
 1. 검증에 사용한 Godot 버전은 **4.7.2**입니다.
 2. 저장소를 내려받고 Godot에서 `project.godot`을 가져옵니다.
